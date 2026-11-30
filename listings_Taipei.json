@@ -1,7 +1,29 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-11-30 04:12 UTC",
+  "last_checked": "2026-11-30 08:11 UTC",
   "listings": [
+    {
+      "id": "22428822",
+      "link": "https://rent.591.com.tw/22428822",
+      "title": "🌸內湖站🌸小資首選🌸變頻冷氣🌸垃圾代收🌸低樓層",
+      "room_type": "獨立套房",
+      "size": "8坪",
+      "floor": "3F/4F",
+      "address": "內湖區-內湖路二段",
+      "rent": "15,000",
+      "updated": "新上架"
+    },
+    {
+      "id": "22428805",
+      "link": "https://rent.591.com.tw/22428805",
+      "title": "🌸西湖站🌸小資首選🌸電梯大樓🌸變頻冷氣🌸機能便利",
+      "room_type": "獨立套房",
+      "size": "10坪",
+      "floor": "3F/4F",
+      "address": "內湖區-內湖路一段1巷",
+      "rent": "14,000",
+      "updated": "新上架"
+    },
     {
       "id": "22426700",
       "link": "https://rent.591.com.tw/22426700",
@@ -122,28 +144,6 @@
       "address": "內湖區-金龍路",
       "rent": "13,800",
       "updated": "2天前"
-    },
-    {
-      "id": "22367458",
-      "link": "https://rent.591.com.tw/22367458",
-      "title": "🌸西湖站🌸小資首選🌸電梯大樓🌸變頻冷氣🌸機能便利",
-      "room_type": "獨立套房",
-      "size": "10坪",
-      "floor": "3F/4F",
-      "address": "內湖區-內湖路一段1巷9弄",
-      "rent": "14,000",
-      "updated": "2小時內"
-    },
-    {
-      "id": "22367456",
-      "link": "https://rent.591.com.tw/22367456",
-      "title": "🌸內湖站🌸小資首選🌸變頻冷氣🌸垃圾代收🌸低樓層",
-      "room_type": "獨立套房",
-      "size": "8坪",
-      "floor": "3F/4F",
-      "address": "內湖區-內湖路二段",
-      "rent": "15,000",
-      "updated": "2小時內"
     },
     {
       "id": "22364953",
