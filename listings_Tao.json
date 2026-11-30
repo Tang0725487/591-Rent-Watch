@@ -1,6 +1,6 @@
 {
   "url": "https://rent.591.com.tw/list?region=6&metro=278&station=66330,66331,66332&notice=not_cover&price=$_12000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-11-29 12:12 UTC",
+  "last_checked": "2026-11-30 00:11 UTC",
   "listings": [
     {
       "id": "22421333",
@@ -11,7 +11,7 @@
       "floor": "1F/3F",
       "address": "大園區-高鐵北路二段135巷",
       "rent": "12,000",
-      "updated": "11小時前更新"
+      "updated": "2小時內更新"
     },
     {
       "id": "22419746",
@@ -22,29 +22,29 @@
       "floor": "2F/2F",
       "address": "中壢區-高鐵站前西路二段",
       "rent": "12,000",
-      "updated": "昨日更新"
+      "updated": "3天前更新"
     },
     {
       "id": "22417247",
       "link": "https://rent.591.com.tw/22417247",
-      "title": "青埔超甜套房!!!透天電梯採光房拎包入住",
+      "title": "青埔超甜套房!!!透天電梯採光房拎包入住💎💎💎",
       "room_type": "分租套房",
       "size": "9坪",
       "floor": "3F/4F",
       "address": "中壢區-民權路四段",
       "rent": "12,000",
-      "updated": "9小時前更新"
+      "updated": "21小時內更新"
     },
     {
       "id": "22411541",
       "link": "https://rent.591.com.tw/22411541",
       "title": "A19青埔/青璞匯住宅B5平面汽車位/近A棟電梯",
-      "room_type": "車位平面式",
+      "room_type": "車位",
       "size": "12.4坪",
       "floor": "",
       "address": "中壢區-高鐵南路二段",
       "rent": "2,100",
-      "updated": "7小時前更新"
+      "updated": "19小時內更新"
     },
     {
       "id": "22402031",
@@ -55,7 +55,7 @@
       "floor": "11F/15F",
       "address": "中壢區-春德路",
       "rent": "8,800",
-      "updated": "14小時前更新"
+      "updated": "昨日更新"
     },
     {
       "id": "22398182",
@@ -66,13 +66,13 @@
       "floor": "4F/5F",
       "address": "中壢區-高鐵北路二段",
       "rent": "8,500",
-      "updated": "15小時前更新"
+      "updated": "3小時內更新"
     },
     {
       "id": "22274305",
       "link": "https://rent.591.com.tw/22274305",
       "title": "桃園高鐵/捷運A18站前地下室平面車位",
-      "room_type": "車位平面式",
+      "room_type": "車位",
       "size": "15坪",
       "floor": "",
       "address": "中壢區-高鐵站前路408號",
