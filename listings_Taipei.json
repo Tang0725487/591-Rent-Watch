@@ -1,6 +1,6 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-01 04:11 UTC",
+  "last_checked": "2026-12-01 08:10 UTC",
   "listings": [
     {
       "id": "22428822",
@@ -122,17 +122,6 @@
       "address": "南港區-研究院路一段65巷2號",
       "rent": "13,000",
       "updated": "13分鐘內更新"
-    },
-    {
-      "id": "22395138",
-      "link": "https://rent.591.com.tw/22395138",
-      "title": "近捷運站.西湖科學園區.瑞光路洲子街陽光街內湖路一段",
-      "room_type": "獨立套房",
-      "size": "8坪",
-      "floor": "5F/5F",
-      "address": "內湖區-內湖路一段737巷",
-      "rent": "13,500",
-      "updated": "8小時內更新"
     },
     {
       "id": "22374895",
