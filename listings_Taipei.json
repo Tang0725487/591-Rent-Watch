@@ -1,6 +1,6 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-11-30 12:12 UTC",
+  "last_checked": "2026-12-01 00:10 UTC",
   "listings": [
     {
       "id": "22428822",
@@ -232,17 +232,6 @@
       "address": "內湖區-內湖路二段",
       "rent": "14,999",
       "updated": "5小時內更新"
-    },
-    {
-      "id": "22267590",
-      "link": "https://rent.591.com.tw/22267590",
-      "title": "家具齊全垃圾代收，租補後僅10400元，再贈10天搬家期",
-      "room_type": "獨立套房",
-      "size": "8坪",
-      "floor": "5F/6F",
-      "address": "內湖區-東湖路160巷10弄",
-      "rent": "14,000",
-      "updated": "13分鐘內更新"
     },
     {
       "id": "21679704",
