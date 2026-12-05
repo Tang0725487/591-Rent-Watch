@@ -1,7 +1,18 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-05 00:12 UTC",
+  "last_checked": "2026-12-05 12:00 UTC",
   "listings": [
+    {
+      "id": "22462126",
+      "link": "https://rent.591.com.tw/22462126",
+      "title": "近中研院-大空間大陽台-舒適套房",
+      "room_type": "獨立套房",
+      "size": "8坪",
+      "floor": "1F/4F",
+      "address": "南港區-合順街",
+      "rent": "11,000",
+      "updated": "59分鐘內更新"
+    },
     {
       "id": "22461269",
       "link": "https://rent.591.com.tw/22461269",
