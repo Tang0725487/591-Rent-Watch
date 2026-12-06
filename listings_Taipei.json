@@ -1,7 +1,18 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-06 08:12 UTC",
+  "last_checked": "2026-12-06 12:11 UTC",
   "listings": [
+    {
+      "id": "22468343",
+      "link": "https://rent.591.com.tw/22468343",
+      "title": "獨立衛浴、陽台、洗衣機中研院對面",
+      "room_type": "獨立套房",
+      "size": "8坪",
+      "floor": "5F/5F",
+      "address": "南港區-研究院路二段70巷",
+      "rent": "13,500",
+      "updated": "11分鐘內更新"
+    },
     {
       "id": "22467077",
       "link": "https://rent.591.com.tw/22467077",
@@ -155,17 +166,6 @@
       "address": "內湖區-內湖路一段629巷101弄",
       "rent": "14,888",
       "updated": "11分鐘內更新"
-    },
-    {
-      "id": "22422731",
-      "link": "https://rent.591.com.tw/22422731",
-      "title": "✅歡迎立即預約12/6起看屋✅南港展館✅採光✅機能✅獨洗台電",
-      "room_type": "獨立套房",
-      "size": "8坪",
-      "floor": "4F/5F",
-      "address": "南港區-橫科路4巷3弄",
-      "rent": "11,888",
-      "updated": "2小時內更新"
     },
     {
       "id": "14545501",
