@@ -1,7 +1,40 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-07 00:11 UTC",
+  "last_checked": "2026-12-07 04:12 UTC",
   "listings": [
+    {
+      "id": "22334089",
+      "link": "https://rent.591.com.tw/22334089",
+      "title": "★捷運港墘站.舒適採光設計感套房",
+      "room_type": "獨立套房",
+      "size": "8坪",
+      "floor": "4F/5F",
+      "address": "內湖區-內湖路一段629巷101弄",
+      "rent": "14,888",
+      "updated": "2小時內更新"
+    },
+    {
+      "id": "22471254",
+      "link": "https://rent.591.com.tw/22471254",
+      "title": "近研究院路，全新套房出租",
+      "room_type": "獨立套房",
+      "size": "10坪",
+      "floor": "1F/2F",
+      "address": "南港區-研究院路三段",
+      "rent": "12,000",
+      "updated": "2小時內更新"
+    },
+    {
+      "id": "22471209",
+      "link": "https://rent.591.com.tw/22471209",
+      "title": "近研究院，全新套房出租(有兩房)",
+      "room_type": "獨立套房",
+      "size": "10坪",
+      "floor": "2F/2F",
+      "address": "南港區-研究院路三段",
+      "rent": "13,000",
+      "updated": "2小時內更新"
+    },
     {
       "id": "22468343",
       "link": "https://rent.591.com.tw/22468343",
@@ -100,17 +133,6 @@
       "address": "內湖區-麗山街",
       "rent": "10,500",
       "updated": "3小時內更新"
-    },
-    {
-      "id": "22454750",
-      "link": "https://rent.591.com.tw/22454750",
-      "title": "三軍總醫院及國防醫學院正對面生活機能佳",
-      "room_type": "獨立套房",
-      "size": "9坪",
-      "floor": "2F/4F",
-      "address": "內湖區-成功路二段",
-      "rent": "10,500",
-      "updated": "11分鐘內更新"
     },
     {
       "id": "22437863",
