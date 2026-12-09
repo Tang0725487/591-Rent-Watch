@@ -1,7 +1,18 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-09 00:10 UTC",
+  "last_checked": "2026-12-09 04:10 UTC",
   "listings": [
+    {
+      "id": "22481110",
+      "link": "https://rent.591.com.tw/22481110",
+      "title": "時尚六星級裝潢~獨立洗衣機大衛浴~點我",
+      "room_type": "獨立套房",
+      "size": "10坪",
+      "floor": "1F/2F",
+      "address": "內湖區-新明路219巷1弄",
+      "rent": "14,000",
+      "updated": "4小時內更新"
+    },
     {
       "id": "22482264",
       "link": "https://rent.591.com.tw/22482264",
