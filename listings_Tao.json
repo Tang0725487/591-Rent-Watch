@@ -1,7 +1,18 @@
 {
   "url": "https://rent.591.com.tw/list?region=6&metro=278&station=66330,66331,66332&notice=not_cover&price=$_12000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-13 08:11 UTC",
+  "last_checked": "2026-12-13 12:10 UTC",
   "listings": [
+    {
+      "id": "22509301",
+      "link": "https://rent.591.com.tw/22509301",
+      "title": "🌿【A17捷運站旁】有廚房/獨立洗衣/採光通風",
+      "room_type": "獨立套房",
+      "size": "8坪",
+      "floor": "1F/3F",
+      "address": "大園區-高鐵北路二段135巷",
+      "rent": "9,800",
+      "updated": "11分鐘內更新"
+    },
     {
       "id": "22496874",
       "link": "https://rent.591.com.tw/22496874",
@@ -11,16 +22,16 @@
       "floor": "3F/6F",
       "address": "中壢區-文智路",
       "rent": "11,500",
-      "updated": "7小時內更新"
+      "updated": "11小時內更新"
     },
     {
       "id": "22484527",
       "link": "https://rent.591.com.tw/22484527",
       "title": "桃園高鐵/捷運A18站前地下室平面車位",
-      "room_type": "",
-      "size": "",
-      "floor": "",
-      "address": "中壢區-高鐵站前路408號",
+      "room_type": "車位",
+      "size": "15坪",
+      "floor": "中壢區-高鐵站前路408號",
+      "address": "",
       "rent": "3,000",
       "updated": "5天前更新"
     },
@@ -33,7 +44,7 @@
       "floor": "3F/4F",
       "address": "中壢區-民權路四段",
       "rent": "11,000",
-      "updated": "7小時內更新"
+      "updated": "11小時內更新"
     },
     {
       "id": "22457994",
@@ -55,7 +66,7 @@
       "floor": "1F/3F",
       "address": "大園區-高鐵北路二段135巷",
       "rent": "9,800",
-      "updated": "2小時內更新"
+      "updated": "6小時內更新"
     },
     {
       "id": "22419746",
@@ -88,7 +99,7 @@
       "floor": "4F/5F",
       "address": "中壢區-高鐵北路二段",
       "rent": "8,500",
-      "updated": "11小時內更新"
+      "updated": "15小時內更新"
     }
   ]
 }
