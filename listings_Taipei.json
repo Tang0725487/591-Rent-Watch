@@ -1,6 +1,6 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-14 00:10 UTC",
+  "last_checked": "2026-12-14 04:10 UTC",
   "listings": [
     {
       "id": "22510282",
@@ -45,17 +45,6 @@
       "address": "內湖區-內湖路三段",
       "rent": "15,000",
       "updated": "14小時內更新"
-    },
-    {
-      "id": "22500594",
-      "link": "https://rent.591.com.tw/22500594",
-      "title": "近捷運文德站【超值租案】獨洗陽台★垃圾代收★有電梯",
-      "room_type": "獨立套房",
-      "size": "8坪",
-      "floor": "5F/7F",
-      "address": "內湖區-內湖路二段",
-      "rent": "14,499",
-      "updated": "3天前更新"
     },
     {
       "id": "22498599",
