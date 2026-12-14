@@ -1,7 +1,18 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-14 04:10 UTC",
+  "last_checked": "2026-12-14 08:10 UTC",
   "listings": [
+    {
+      "id": "22514397",
+      "link": "https://rent.591.com.tw/22514397",
+      "title": "東湖捷運、南軟園區／新裝潢採光。可寵。台電計價。獨立陽台",
+      "room_type": "獨立套房",
+      "size": "8坪",
+      "floor": "1F/4F",
+      "address": "內湖區-安康路315巷",
+      "rent": "15,999 (含水費/網路/第四臺)",
+      "updated": "39分鐘內更新"
+    },
     {
       "id": "22510282",
       "link": "https://rent.591.com.tw/22510282",
@@ -67,17 +78,6 @@
       "address": "大直國家內湖區-內湖路一段1巷9弄",
       "rent": "15,000",
       "updated": "3天前更新"
-    },
-    {
-      "id": "22495860",
-      "link": "https://rent.591.com.tw/22495860",
-      "title": "捷運文德／電梯套房。獨立陽台/洗衣。收垃圾",
-      "room_type": "獨立套房",
-      "size": "8坪",
-      "floor": "5F/7F",
-      "address": "內湖區-內湖路二段103巷",
-      "rent": "14,499",
-      "updated": "18小時內更新"
     },
     {
       "id": "22489853",
@@ -287,6 +287,17 @@
       "address": "南港區-南港路三段80巷",
       "rent": "13,500",
       "updated": "4小時內更新"
+    },
+    {
+      "id": "22407920",
+      "link": "https://rent.591.com.tw/22407920",
+      "title": "內湖捷運站5分鐘，絶佳套房出租（附傢電）",
+      "room_type": "獨立套房",
+      "size": "8坪",
+      "floor": "5F/5F",
+      "address": "內湖區-金湖路16號",
+      "rent": "13,800 (含管理費/水費/網路)",
+      "updated": "2小時內更新"
     },
     {
       "id": "22407688",
