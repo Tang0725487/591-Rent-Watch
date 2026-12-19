@@ -1,6 +1,6 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-19 00:05 UTC",
+  "last_checked": "2026-12-19 04:05 UTC",
   "listings": [
     {
       "id": "22522091",
@@ -78,17 +78,6 @@
       "address": "南港區-昆陽街171巷8弄",
       "rent": "15,000",
       "updated": "4天前更新"
-    },
-    {
-      "id": "22516747",
-      "link": "https://rent.591.com.tw/22516747",
-      "title": "2樓近捷運737商圈安靜大套房",
-      "room_type": "獨立套房",
-      "size": "8坪",
-      "floor": "2F/5F",
-      "address": "內湖區-內湖路二段",
-      "rent": "9,500",
-      "updated": "5天前更新"
     },
     {
       "id": "22514397",
@@ -243,17 +232,6 @@
       "address": "內湖區-內湖路一段629巷101弄",
       "rent": "14,888",
       "updated": "6分鐘內更新"
-    },
-    {
-      "id": "22407688",
-      "link": "https://rent.591.com.tw/22407688",
-      "title": "拎🧳住雙捷西湖港墘/環山路二段23號",
-      "room_type": "獨立套房",
-      "size": "10坪",
-      "floor": "5F/5F",
-      "address": "內湖區-環山路二段",
-      "rent": "11,000",
-      "updated": "4天前更新"
     },
     {
       "id": "19076365",
