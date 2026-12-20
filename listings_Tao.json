@@ -1,5 +1,127 @@
 {
   "url": "https://rent.591.com.tw/list?region=6&metro=278&station=66330,66331,66332&notice=not_cover&price=$_12000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-19 12:05 UTC",
-  "listings": []
+  "last_checked": "2026-12-20 00:05 UTC",
+  "listings": [
+    {
+      "id": "22545232",
+      "link": "https://rent.591.com.tw/22545232",
+      "title": "🏡青埔A19近捷運💕小資首選-優美套房✔含網路/第四台",
+      "room_type": "獨立套房",
+      "ping": 9,
+      "floor": "3F/4F",
+      "rent": "11,000",
+      "address": "中壢區-民權路四段",
+      "updated": "10 hours ago"
+    },
+    {
+      "id": "22531439",
+      "link": "https://rent.591.com.tw/22531439",
+      "title": "單身，或雙人，情侶雙住",
+      "room_type": "分租套房",
+      "ping": 9,
+      "floor": "4F/5F",
+      "rent": "10,500",
+      "address": "中壢區-領航北路二段78巷2號",
+      "updated": "14 hours ago"
+    },
+    {
+      "id": "22516070",
+      "link": "https://rent.591.com.tw/22516070",
+      "title": "青埔可租補超甜套房💎透天電梯採光房拎包入住💎💎💎",
+      "room_type": "分租套房",
+      "ping": 9,
+      "floor": "3F/4F",
+      "rent": "11,000",
+      "address": "中壢區-民權路四段",
+      "updated": "2 days ago"
+    },
+    {
+      "id": "22509301",
+      "link": "https://rent.591.com.tw/22509301",
+      "title": "🌿【A17捷運站旁】有廚房/獨立洗衣/採光通風",
+      "room_type": "獨立套房",
+      "ping": 8,
+      "floor": "1F/3F",
+      "rent": "9,800",
+      "address": "大園區-高鐵北路二段135巷",
+      "updated": "6 minutes ago"
+    },
+    {
+      "id": "22496874",
+      "link": "https://rent.591.com.tw/22496874",
+      "title": "地點佳**適住,工作室整層大套房,捷19,近全聯",
+      "room_type": "獨立套房",
+      "ping": 12.5,
+      "floor": "3F/6F",
+      "rent": "11,500",
+      "address": "中壢區-文智路",
+      "updated": "7 days ago"
+    },
+    {
+      "id": "22484527",
+      "link": "https://rent.591.com.tw/22484527",
+      "title": "桃園高鐵/捷運A18站前地下室平面車位",
+      "room_type": "車位",
+      "ping": 15,
+      "floor": "未標示",
+      "rent": "3,000",
+      "address": "中壢區-高鐵站前路408號",
+      "updated": "11 days ago"
+    },
+    {
+      "id": "22457994",
+      "link": "https://rent.591.com.tw/22457994",
+      "title": "✨中壢高鐵特區｜CP獨立日照電梯套房·有對外窗·獨立洗衣",
+      "room_type": "獨立套房",
+      "ping": 8,
+      "floor": "4F/5F",
+      "rent": "8,500",
+      "address": "中壢區-高鐵北路二段",
+      "updated": "36 minutes ago"
+    },
+    {
+      "id": "22421333",
+      "link": "https://rent.591.com.tw/22421333",
+      "title": "國際高中A17,A18捷運高鐵站旁套房",
+      "room_type": "獨立套房",
+      "ping": 8,
+      "floor": "1F/3F",
+      "rent": "9,500",
+      "address": "大園區-高鐵北路二段135巷",
+      "updated": "19 hours ago"
+    },
+    {
+      "id": "22419746",
+      "link": "https://rent.591.com.tw/22419746",
+      "title": "中壢高鐵站、飲水機棒球場獨立陽台洗衣機電梯套房",
+      "room_type": "獨立套房",
+      "ping": 10,
+      "floor": "2F/2F",
+      "rent": "12,000",
+      "address": "中壢區-高鐵站前西路二段",
+      "updated": "5 days ago"
+    },
+    {
+      "id": "22402031",
+      "link": "https://rent.591.com.tw/22402031",
+      "title": "新潤A18套雅房青埔桃園高鐵",
+      "room_type": "分租套房",
+      "ping": 13,
+      "floor": "11F/15F",
+      "rent": "8,800",
+      "address": "中壢區-春德路",
+      "updated": "5 days ago"
+    },
+    {
+      "id": "22398182",
+      "link": "https://rent.591.com.tw/22398182",
+      "title": "緊臨高鐵及捷運站",
+      "room_type": "獨立套房",
+      "ping": 8,
+      "floor": "4F/5F",
+      "rent": "8,500",
+      "address": "中壢區-高鐵北路二段",
+      "updated": "3 hours ago"
+    }
+  ]
 }
