@@ -1,7 +1,18 @@
 {
   "url": "https://rent.591.com.tw/list?region=6&metro=278&station=66330,66331,66332&notice=not_cover&price=$_12000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-20 12:05 UTC",
+  "last_checked": "2026-12-21 00:05 UTC",
   "listings": [
+    {
+      "id": "22549126",
+      "link": "https://rent.591.com.tw/22549126",
+      "title": "✨中壢高鐵特區｜CP獨立日照電梯套房·有對外窗·獨立洗衣",
+      "room_type": "獨立套房",
+      "ping": 8,
+      "floor": "4F/5F",
+      "rent": "8,500",
+      "address": "中壢區-高鐵北路二段",
+      "updated": "2小時內更新"
+    },
     {
       "id": "22545232",
       "link": "https://rent.591.com.tw/22545232",
@@ -11,7 +22,7 @@
       "floor": "3F/4F",
       "rent": "11,000",
       "address": "中壢區-民權路四段",
-      "updated": "22小時內更新"
+      "updated": "2天前更新"
     },
     {
       "id": "22531439",
@@ -22,7 +33,7 @@
       "floor": "4F/5F",
       "rent": "10,500",
       "address": "中壢區-領航北路二段78巷2號",
-      "updated": "昨日更新"
+      "updated": "2天前更新"
     },
     {
       "id": "22516070",
@@ -69,17 +80,6 @@
       "updated": "12天前更新"
     },
     {
-      "id": "22457994",
-      "link": "https://rent.591.com.tw/22457994",
-      "title": "✨中壢高鐵特區｜CP獨立日照電梯套房·有對外窗·獨立洗衣",
-      "room_type": "獨立套房",
-      "ping": 8,
-      "floor": "4F/5F",
-      "rent": "8,500",
-      "address": "中壢區-高鐵北路二段",
-      "updated": "36分鐘內更新"
-    },
-    {
       "id": "22421333",
       "link": "https://rent.591.com.tw/22421333",
       "title": "國際高中A17,A18捷運高鐵站旁套房",
@@ -88,7 +88,7 @@
       "floor": "1F/3F",
       "rent": "9,500",
       "address": "大園區-高鐵北路二段135巷",
-      "updated": "12小時內更新"
+      "updated": "24小時內更新"
     },
     {
       "id": "22419746",
@@ -110,7 +110,7 @@
       "floor": "11F/15F",
       "rent": "8,800",
       "address": "中壢區-春德路",
-      "updated": "3小時內更新"
+      "updated": "15小時內更新"
     },
     {
       "id": "22398182",
@@ -121,7 +121,7 @@
       "floor": "4F/5F",
       "rent": "8,500",
       "address": "中壢區-高鐵北路二段",
-      "updated": "15小時內更新"
+      "updated": "昨日更新"
     }
   ]
 }
