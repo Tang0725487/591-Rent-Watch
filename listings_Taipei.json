@@ -1,28 +1,28 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-22 12:05 UTC",
+  "last_checked": "2026-12-23 00:05 UTC",
   "listings": [
     {
       "id": "22559844",
       "link": "https://rent.591.com.tw/22559844",
-      "title": "捷運內湖／全新套房。變頻冷氣。收垃圾。生活機能強。優選好屋",
+      "title": "捷運內湖／全新套房。變頻冷氣。收垃圾。生活機能強。",
       "room_type": "獨立套房",
       "ping": 8.0,
       "floor": "4F/4F",
       "rent": "14,998",
       "address": "內湖區-內湖路二段",
-      "updated": "2小時內更新"
+      "updated": "14小時內更新"
     },
     {
       "id": "22549374",
       "link": "https://rent.591.com.tw/22549374",
-      "title": "帶著衣物即可進住優選好屋",
+      "title": "帶著衣物即可進住",
       "room_type": "獨立套房",
       "ping": 9.0,
       "floor": "6F/6F",
       "rent": "11,500",
       "address": "內湖區-港華街107巷18號",
-      "updated": "11小時內更新"
+      "updated": "23小時內更新"
     },
     {
       "id": "22546182",
@@ -33,23 +33,23 @@
       "floor": "1F/2F",
       "rent": "12,000",
       "address": "南港區-研究院路三段",
-      "updated": "10小時內更新"
+      "updated": "22小時內更新"
     },
     {
       "id": "22545779",
       "link": "https://rent.591.com.tw/22545779",
-      "title": "精選",
+      "title": "✅歡迎立即預約12/28起看屋✅西湖捷運站✅採光✅台電計費",
       "room_type": "獨立套房",
       "ping": 8.0,
       "floor": "5F/5F",
       "rent": "12,499",
       "address": "內湖區-內湖路一段285巷65弄",
-      "updated": "2小時內更新"
+      "updated": "6分鐘內更新"
     },
     {
       "id": "22522091",
       "link": "https://rent.591.com.tw/22522091",
-      "title": "昆陽捷運站6分新套房忠孝東路內湖路一段優選好屋",
+      "title": "昆陽捷運站6分新套房忠孝東路內湖路一段",
       "room_type": "獨立套房",
       "ping": 10.0,
       "floor": "4F/4F",
@@ -66,40 +66,40 @@
       "floor": "3F/3F",
       "rent": "14,999",
       "address": "內湖區-內湖路二段",
-      "updated": "6小時內更新"
+      "updated": "18小時內更新"
     },
     {
       "id": "22527473",
       "link": "https://rent.591.com.tw/22527473",
-      "title": "步行捷運西湖站3分鐘，格局方正，適合內科上班族優選好屋",
+      "title": "步行捷運西湖站3分鐘，格局方正，適合內科上班族",
       "room_type": "獨立套房",
       "ping": 8.5,
       "floor": "5F/5F",
       "rent": "12,000",
       "address": "內湖區-內湖路一段323巷5弄",
-      "updated": ""
+      "updated": "7天前更新"
     },
     {
       "id": "22524460",
       "link": "https://rent.591.com.tw/22524460",
-      "title": "2樓近捷運737商圈安靜大套房優選好屋",
+      "title": "2樓近捷運737商圈安靜大套房",
       "room_type": "獨立套房",
       "ping": 8.0,
       "floor": "2F/5F",
       "rent": "9,500",
       "address": "內湖區-內湖路二段",
-      "updated": ""
+      "updated": "7天前更新"
     },
     {
       "id": "22524403",
       "link": "https://rent.591.com.tw/22524403",
-      "title": "精選",
+      "title": "2樓近捷運737商圈安靜大套房",
       "room_type": "獨立套房",
       "ping": 8.0,
       "floor": "2F/5F",
       "rent": "9,500",
       "address": "內湖區-內湖路二段",
-      "updated": ""
+      "updated": "7天前更新"
     },
     {
       "id": "22522907",
@@ -110,23 +110,23 @@
       "floor": "2F/4F",
       "rent": "15,000",
       "address": "南港區-昆陽街171巷8弄",
-      "updated": ""
+      "updated": "8天前更新"
     },
     {
       "id": "22514397",
       "link": "https://rent.591.com.tw/22514397",
-      "title": "東湖捷運、南軟園區／新裝潢採光。可寵。台電計價。獨立陽台優選好屋",
+      "title": "東湖捷運、南軟園區／新裝潢採光。可寵。台電計價。獨立陽台",
       "room_type": "獨立套房",
       "ping": 8.0,
       "floor": "1F/4F",
       "rent": "15,999",
       "address": "內湖區-安康路315巷",
-      "updated": "10小時內更新"
+      "updated": "22小時內更新"
     },
     {
       "id": "22512681",
       "link": "https://rent.591.com.tw/22512681",
-      "title": "東湖捷運/南軟園區、新裝潢採光、可寵、台電計價、獨立陽台優選好屋",
+      "title": "東湖捷運/南軟園區、新裝潢採光、可寵、台電計價、獨立陽台",
       "room_type": "獨立套房",
       "ping": 8.0,
       "floor": "1F/4F",
@@ -137,18 +137,18 @@
     {
       "id": "22510282",
       "link": "https://rent.591.com.tw/22510282",
-      "title": "近中華技術學院.中央研究院.南港科學園區優選好屋",
+      "title": "近中華技術學院.中央研究院.南港科學園區",
       "room_type": "獨立套房",
       "ping": 9.0,
       "floor": "4F/4F",
       "rent": "8,800",
       "address": "南港區-舊莊街一段145巷2弄",
-      "updated": "5小時內更新"
+      "updated": "6分鐘內更新"
     },
     {
       "id": "22504982",
       "link": "https://rent.591.com.tw/22504982",
-      "title": "採光佳(向陽公園.玉成國小)獨立廚房優選好屋",
+      "title": "採光佳(向陽公園.玉成國小)獨立廚房",
       "room_type": "獨立套房",
       "ping": 15.0,
       "floor": "4F/5F",
@@ -165,29 +165,29 @@
       "floor": "2F/4F",
       "rent": "12,500",
       "address": "內湖區-成功路二段",
-      "updated": "昨日更新"
+      "updated": "2天前更新"
     },
     {
       "id": "22489020",
       "link": "https://rent.591.com.tw/22489020",
-      "title": "近內湖捷運双人美套房/獨立洗衣機双人沙發優選好屋",
+      "title": "近內湖捷運双人美套房/獨立洗衣機双人沙發",
       "room_type": "獨立套房",
       "ping": 9.0,
       "floor": "5F/5F",
       "rent": "13,800",
       "address": "內湖區-金龍路",
-      "updated": "6小時內更新"
+      "updated": "18小時內更新"
     },
     {
       "id": "22482264",
       "link": "https://rent.591.com.tw/22482264",
-      "title": "✔近捷運/研究院✔全新整理✔溫馨超值房優選好屋",
+      "title": "✔近捷運/研究院✔全新整理✔溫馨超值房",
       "room_type": "獨立套房",
       "ping": 10.0,
       "floor": "2F/4F",
       "rent": "13,000",
       "address": "南港區-忠孝東路七段596巷",
-      "updated": "11小時內更新"
+      "updated": "23小時內更新"
     },
     {
       "id": "22481110",
@@ -198,18 +198,18 @@
       "floor": "1F/2F",
       "rent": "14,000",
       "address": "內湖區-新明路219巷1弄",
-      "updated": "20小時內更新"
+      "updated": "昨日更新"
     },
     {
       "id": "22465786",
       "link": "https://rent.591.com.tw/22465786",
-      "title": "套房出租近三民國中(對面靜巷)5摟頂加優選好屋",
+      "title": "套房出租近三民國中(對面靜巷)5摟頂加",
       "room_type": "獨立套房",
       "ping": 8.0,
       "floor": "5F/5F",
       "rent": "11,000",
       "address": "內湖區-民權東路六段90巷",
-      "updated": ""
+      "updated": "18天前更新"
     },
     {
       "id": "22456700",
@@ -220,12 +220,12 @@
       "floor": "4F/4F",
       "rent": "10,500",
       "address": "內湖區-麗山街",
-      "updated": ""
+      "updated": "14天前更新"
     },
     {
       "id": "19076365",
       "link": "https://rent.591.com.tw/19076365",
-      "title": "精選",
+      "title": "上班族的安居避風港",
       "room_type": "獨立套房",
       "ping": 8.5,
       "floor": "1F/3F",
@@ -242,7 +242,7 @@
       "floor": "5F/5F",
       "rent": "16,000",
       "address": "內湖區-內湖路一段737巷",
-      "updated": ""
+      "updated": "5天前更新"
     }
   ]
 }
