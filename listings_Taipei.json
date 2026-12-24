@@ -1,7 +1,18 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-24 04:05 UTC",
+  "last_checked": "2026-12-24 08:05 UTC",
   "listings": [
+    {
+      "id": "22568301",
+      "link": "https://rent.591.com.tw/22568301",
+      "title": "🌸內湖站🌸小資首選🌸變頻冷氣🌸垃圾代收🌸低樓層",
+      "room_type": "獨立套房",
+      "ping": 8,
+      "floor": "3F/4F",
+      "rent": "15,000",
+      "address": "內湖區-內湖路二段",
+      "updated": "3小時內更新"
+    },
     {
       "id": "22559844",
       "link": "https://rent.591.com.tw/22559844",
