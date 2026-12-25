@@ -1,7 +1,18 @@
 {
   "url": "https://rent.591.com.tw/list?region=6&metro=278&station=66330,66331,66332&notice=not_cover&price=$_12000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-25 04:06 UTC",
+  "last_checked": "2026-12-25 08:06 UTC",
   "listings": [
+    {
+      "id": "22573610",
+      "link": "https://rent.591.com.tw/22573610",
+      "title": "小薇租屋🍒近華泰名品城🍒電梯套房🍒拎包入住🍒",
+      "room_type": "獨立套房",
+      "ping": 8,
+      "floor": "4F/5F",
+      "rent": "8,500",
+      "address": "中壢區-高鐵北路二段",
+      "updated": "2小時內更新"
+    },
     {
       "id": "22572535",
       "link": "https://rent.591.com.tw/22572535",
