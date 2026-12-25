@@ -1,7 +1,18 @@
 {
   "url": "https://rent.591.com.tw/list?region=6&metro=278&station=66330,66331,66332&notice=not_cover&price=$_12000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-25 00:05 UTC",
+  "last_checked": "2026-12-25 04:06 UTC",
   "listings": [
+    {
+      "id": "22572535",
+      "link": "https://rent.591.com.tw/22572535",
+      "title": "新潤A18套雅房青埔桃園高鐵",
+      "room_type": "分租套房",
+      "ping": 13,
+      "floor": "11F/15F",
+      "rent": "8,800",
+      "address": "中壢區-春德路",
+      "updated": "2小時內更新"
+    },
     {
       "id": "22572197",
       "link": "https://rent.591.com.tw/22572197",
@@ -11,7 +22,7 @@
       "floor": "4F/5F",
       "rent": "8,500",
       "address": "中壢區-高鐵北路二段",
-      "updated": "2小時前更新"
+      "updated": "6小時內更新"
     },
     {
       "id": "22571735",
@@ -22,7 +33,7 @@
       "floor": "4F/5F",
       "rent": "8,500",
       "address": "中壢區-高鐵北路二段",
-      "updated": "8小時前更新"
+      "updated": "4小時內更新"
     },
     {
       "id": "22562892",
@@ -44,7 +55,7 @@
       "floor": "3F/4F",
       "rent": "11,000",
       "address": "中壢區-民權路四段",
-      "updated": "18小時前更新"
+      "updated": "22小時內更新"
     },
     {
       "id": "22531439",
@@ -55,7 +66,7 @@
       "floor": "4F/5F",
       "rent": "10,500",
       "address": "中壢區-領航北路二段78巷2號",
-      "updated": "22小時前更新"
+      "updated": "昨日更新"
     },
     {
       "id": "22516070",
@@ -66,7 +77,7 @@
       "floor": "3F/4F",
       "rent": "11,000",
       "address": "中壢區-民權路四段",
-      "updated": "2天前更新"
+      "updated": "3天前更新"
     },
     {
       "id": "22496874",
@@ -77,7 +88,7 @@
       "floor": "3F/6F",
       "rent": "11,500",
       "address": "中壢區-文智路",
-      "updated": "12天前更新"
+      "updated": "13天前更新"
     },
     {
       "id": "22419746",
