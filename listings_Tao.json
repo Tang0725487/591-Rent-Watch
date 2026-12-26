@@ -1,6 +1,6 @@
 {
   "url": "https://rent.591.com.tw/list?region=6&metro=278&station=66330,66331,66332&notice=not_cover&price=$_12000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-26 04:05 UTC",
+  "last_checked": "2026-12-26 08:05 UTC",
   "listings": [
     {
       "id": "22573610",
@@ -11,7 +11,7 @@
       "floor": "4F/5F",
       "rent": "8,500",
       "address": "中壢區-高鐵北路二段",
-      "updated": "7小時內更新"
+      "updated": "6小時內更新"
     },
     {
       "id": "22572535",
@@ -22,7 +22,7 @@
       "floor": "11F/15F",
       "rent": "8,800",
       "address": "中壢區-春德路",
-      "updated": "10小時內更新"
+      "updated": "20小時內更新"
     },
     {
       "id": "22572197",
@@ -33,7 +33,7 @@
       "floor": "4F/5F",
       "rent": "8,500",
       "address": "中壢區-高鐵北路二段",
-      "updated": "14小時內更新"
+      "updated": "15分鐘內更新"
     },
     {
       "id": "22571735",
@@ -51,7 +51,7 @@
       "link": "https://rent.591.com.tw/22562892",
       "title": "高鐵機捷A18雅緻套房",
       "room_type": "分租套房",
-      "ping": "8.8坪",
+      "ping": 8.8,
       "floor": "4F/4F",
       "rent": "9,800",
       "address": "大園區-皇家七街",
@@ -66,7 +66,7 @@
       "floor": "3F/4F",
       "rent": "11,000",
       "address": "中壢區-民權路四段",
-      "updated": "7小時內更新"
+      "updated": "4小時內更新"
     },
     {
       "id": "22531439",
@@ -77,7 +77,7 @@
       "floor": "4F/5F",
       "rent": "10,500",
       "address": "中壢區-領航北路二段78巷2號",
-      "updated": "昨日更新"
+      "updated": "3天前更新"
     },
     {
       "id": "22516070",
@@ -88,18 +88,18 @@
       "floor": "3F/4F",
       "rent": "11,000",
       "address": "中壢區-民權路四段",
-      "updated": "3天前更新"
+      "updated": "4天前更新"
     },
     {
       "id": "22496874",
       "link": "https://rent.591.com.tw/22496874",
       "title": "地點佳**適住,工作室整層大套房,捷19,近全聯",
       "room_type": "獨立套房",
-      "ping": "12.5坪",
+      "ping": 12.5,
       "floor": "3F/6F",
       "rent": "11,500",
       "address": "中壢區-文智路",
-      "updated": "13天前更新"
+      "updated": "14天前更新"
     },
     {
       "id": "22419746",
