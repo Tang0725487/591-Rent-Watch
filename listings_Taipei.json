@@ -1,18 +1,7 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-26 12:05 UTC",
+  "last_checked": "2026-12-27 00:05 UTC",
   "listings": [
-    {
-      "id": "22575026",
-      "link": "https://rent.591.com.tw/22575026",
-      "title": "今天特價😀台北衛星城🙂西湖寧境😄世貿歐風🙂可短租可寵",
-      "room_type": "獨立套房",
-      "ping": 8,
-      "floor": "4F/5F",
-      "rent": "15,500",
-      "address": "內湖區-內湖路一段323巷",
-      "updated": "8小時內更新"
-    },
     {
       "id": "22573055",
       "link": "https://rent.591.com.tw/22573055",
@@ -22,7 +11,7 @@
       "floor": "4F/4F",
       "rent": "16,000",
       "address": "內湖區-東湖路106巷7弄",
-      "updated": "11小時內更新"
+      "updated": "23小時內更新"
     },
     {
       "id": "22572510",
@@ -33,7 +22,7 @@
       "floor": "4F/5F",
       "rent": "14,000",
       "address": "內湖區-康寧路一段26巷",
-      "updated": "9小時內更新"
+      "updated": "21小時內更新"
     },
     {
       "id": "22568301",
@@ -55,7 +44,7 @@
       "floor": "4F/4F",
       "rent": "14,998",
       "address": "內湖區-內湖路二段",
-      "updated": "9小時內更新"
+      "updated": "21小時內更新"
     },
     {
       "id": "22550074",
@@ -88,7 +77,7 @@
       "floor": "1F/2F",
       "rent": "12,000",
       "address": "南港區-研究院路三段",
-      "updated": "9小時內更新"
+      "updated": "21小時內更新"
     },
     {
       "id": "22545779",
@@ -99,7 +88,7 @@
       "floor": "5F/5F",
       "rent": "12,499",
       "address": "內湖區-內湖路一段285巷65弄",
-      "updated": "2小時內更新"
+      "updated": "6分鐘內更新"
     },
     {
       "id": "22522091",
@@ -121,7 +110,7 @@
       "floor": "3F/3F",
       "rent": "14,999",
       "address": "內湖區-內湖路二段",
-      "updated": "23小時內更新"
+      "updated": "2天前更新"
     },
     {
       "id": "22527473",
@@ -154,7 +143,7 @@
       "floor": "1F/4F",
       "rent": "15,999",
       "address": "內湖區-安康路315巷",
-      "updated": "9小時內更新"
+      "updated": "21小時內更新"
     },
     {
       "id": "22512681",
@@ -209,7 +198,7 @@
       "floor": "5F/5F",
       "rent": "13,800",
       "address": "內湖區-金龍路",
-      "updated": "昨日更新"
+      "updated": "10小時內更新"
     },
     {
       "id": "22482264",
@@ -231,7 +220,7 @@
       "floor": "5F/5F",
       "rent": "11,000",
       "address": "內湖區-民權東路六段90巷",
-      "updated": "21天前更新"
+      "updated": "22天前更新"
     }
   ]
 }
