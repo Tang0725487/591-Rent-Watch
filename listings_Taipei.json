@@ -1,7 +1,18 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-29 00:05 UTC",
+  "last_checked": "2026-12-29 04:05 UTC",
   "listings": [
+    {
+      "id": "22590996",
+      "link": "https://rent.591.com.tw/22590996",
+      "title": "🌸內湖站🌸小資首選🌸變頻冷氣🌸垃圾代收🌸低樓層",
+      "room_type": "獨立套房",
+      "ping": 8.0,
+      "floor": "3F/4F",
+      "rent": "15,000",
+      "address": "內湖區-內湖路二段",
+      "updated": "2小時內更新"
+    },
     {
       "id": "22586788",
       "link": "https://rent.591.com.tw/22586788",
@@ -11,7 +22,7 @@
       "floor": "4F/5F",
       "rent": "15,500",
       "address": "內湖區-內湖路一段629巷27弄8號",
-      "updated": "10小時內更新"
+      "updated": "3小時內更新"
     },
     {
       "id": "22585424",
@@ -22,7 +33,7 @@
       "floor": "4F/4F",
       "rent": "14,998",
       "address": "內湖區-內湖路二段",
-      "updated": "19小時內更新"
+      "updated": "23小時內更新"
     },
     {
       "id": "22573055",
@@ -33,7 +44,7 @@
       "floor": "4F/4F",
       "rent": "16,000",
       "address": "內湖區-東湖路106巷7弄",
-      "updated": "2天前更新"
+      "updated": "2小時內更新"
     },
     {
       "id": "22572510",
@@ -44,18 +55,7 @@
       "floor": "4F/5F",
       "rent": "14,000",
       "address": "內湖區-康寧路一段26巷5號",
-      "updated": "23小時內更新"
-    },
-    {
-      "id": "22568301",
-      "link": "https://rent.591.com.tw/22568301",
-      "title": "🌸內湖站🌸小資首選🌸變頻冷氣🌸垃圾代收🌸低樓層",
-      "room_type": "獨立套房",
-      "ping": 8.0,
-      "floor": "3F/4F",
-      "rent": "15,000",
-      "address": "內湖區-內湖路二段",
-      "updated": "3小時內更新"
+      "updated": "昨日更新"
     },
     {
       "id": "22550074",
@@ -66,23 +66,12 @@
       "floor": "3F/4F",
       "rent": "14,500",
       "address": "南港區-玉成街166巷32弄",
-      "updated": "13小時內更新"
-    },
-    {
-      "id": "22549374",
-      "link": "https://rent.591.com.tw/22549374",
-      "title": "帶著衣物即可進住",
-      "room_type": "獨立套房",
-      "ping": 9.0,
-      "floor": "6F/6F",
-      "rent": "11,500",
-      "address": "內湖區-港華街107巷18號",
-      "updated": "7天前更新"
+      "updated": "17小時內更新"
     },
     {
       "id": "22545779",
       "link": "https://rent.591.com.tw/22545779",
-      "title": "✅歡迎立即預約12/28起看屋✅西湖捷運✅採光獨洗✅機能台電",
+      "title": "✅內科✅西湖捷運✅採光✅獨洗✅機能✅台電計費",
       "room_type": "獨立套房",
       "ping": 8.0,
       "floor": "5F/5F",
@@ -110,7 +99,7 @@
       "floor": "3F/3F",
       "rent": "14,999",
       "address": "內湖區-內湖路二段",
-      "updated": "16小時內更新"
+      "updated": "20小時內更新"
     },
     {
       "id": "22527473",
@@ -154,7 +143,7 @@
       "floor": "1F/4F",
       "rent": "15,999",
       "address": "內湖區-安康路315巷",
-      "updated": "19小時內更新"
+      "updated": "23小時內更新"
     },
     {
       "id": "22512681",
@@ -209,7 +198,7 @@
       "floor": "5F/5F",
       "rent": "13,800",
       "address": "內湖區-金龍路",
-      "updated": "24小時內更新"
+      "updated": "昨日更新"
     },
     {
       "id": "22482264",
@@ -220,7 +209,7 @@
       "floor": "2F/4F",
       "rent": "13,000",
       "address": "南港區-忠孝東路七段596巷",
-      "updated": "19小時內更新"
+      "updated": "3小時內更新"
     },
     {
       "id": "22465786",
