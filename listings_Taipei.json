@@ -1,7 +1,18 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2026-12-31 00:05 UTC",
+  "last_checked": "2026-12-31 04:05 UTC",
   "listings": [
+    {
+      "id": "22602817",
+      "link": "https://rent.591.com.tw/22602817",
+      "title": "東湖/葫洲捷運6分鐘南軟內科首選套房",
+      "room_type": "獨立套房",
+      "ping": 10.0,
+      "floor": "B1/5F",
+      "rent": "15,000",
+      "address": "內湖區-康寧路三段189巷73弄",
+      "updated": "新上架"
+    },
     {
       "id": "22600563",
       "link": "https://rent.591.com.tw/22600563",
