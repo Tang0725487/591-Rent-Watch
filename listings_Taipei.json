@@ -1,7 +1,18 @@
 {
   "url": "https://rent.591.com.tw/list?region=1&section=10,11&kind=2&notice=not_cover&price=$_16000$&acreage=8$_$&sort=posttime_desc",
-  "last_checked": "2027-01-01 08:06 UTC",
+  "last_checked": "2027-01-01 12:05 UTC",
   "listings": [
+    {
+      "id": "22608849",
+      "link": "https://rent.591.com.tw/22608849",
+      "title": "東湖1樓套房出租",
+      "room_type": "獨立套房",
+      "ping": 12,
+      "floor": "1F/1F",
+      "rent": "15,000",
+      "address": "內湖區-康樂街72巷17弄85號",
+      "updated": "屋主白栯囷4小時內更新"
+    },
     {
       "id": "22608032",
       "link": "https://rent.591.com.tw/22608032",
